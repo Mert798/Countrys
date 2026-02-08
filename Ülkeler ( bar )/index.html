@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Ülkeler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Ülke Seç</h2>
+
+<select id="ulkeSec">
+    <option value="turkiye">Türkiye</option>
+    <option value="fransa">Fransa</option>
+    <option value="cin">Çin</option>
+    <option value="almanya">Almanya</option>
+    <option value="japonya">Japonya</option>
+</select>
+
+<div class="kart">
+    <img id="ulkeResim" src="images/turkiye.png" width="270">
+
+    <div class="barGrup">
+        <p>Nüfus</p>
+        <div class="bar">
+            <div id="nufusBar"></div>
+        </div>
+
+        <p>Ekonomi</p>
+        <div class="bar">
+            <div id="ekonomiBar"></div>
+        </div>
+
+        <p>Sanayi</p>
+        <div class="bar">
+            <div id="sanayiBar"></div>
+        </div>
+
+        <p>Eğitim</p>
+        <div class="bar">
+            <div id="egitimBar"></div>
+        </div>
+    </div>
+
+    <p id="aciklama" class="aciklama">Gelişmekte olan ülke</p>
+</div>
+
+<!-- 🔥 JS BURADA VE BODY'NİN EN ALTINDA -->
+<script src="code.js"></script>
+
+</body>
+</html>
